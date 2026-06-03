@@ -1,0 +1,16 @@
+# Java compiled files
+*.class
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated output files
+compressed_files/*
+decompressed_files/*
